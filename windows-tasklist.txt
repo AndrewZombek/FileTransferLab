@@ -1,0 +1,3 @@
+tasklist output from AD02
+Image Name    PID    Session Name
+powershell    4876   Console
